@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDG 5 | Gender Equality - C.O.R.E.</title>
+
+    <style>
+
+        /* GENERAL SETTINGS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5e9;
+            color: #6F1609;
+            line-height: 1.6;
+        }
+
+        /* NAVIGATION */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 5%;
+            background-color: #eb442b;
+        }
+
+        .logo h1 {
+            font-size: 30px;
+        }
+
+        .logo p {
+            font-size: 12px;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #6F1609;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #F8E7D6;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding: 60px 8%;
+            background-color: #EED2B8;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .hero-button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 28px;
+            background-color: #eb442b;
+            color: #183e2d;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        /* INFORMATION CARDS */
+        .card-section {
+            padding: 50px 5%;
+            text-align: center;
+        }
+
+        .card-section h2 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .card-section .subtitle {
+            margin-bottom: 30px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .info-card {
+            display: block;
+            background-color: white;
+            padding: 30px 20px;
+            border-radius: 15px;
+            border: 1px solid #d5dfce;
+            text-decoration: none;
+            color: #6F1609;
+            transition: 0.3s;
+        }
+
+        .info-card:hover {
+            transform: translateY(-6px);
+            background-color: #EED2B8;
+            border-color: #e5ae35;
+        }
+
+        .info-card h3 {
+            margin-bottom: 12px;
+            font-size: 21px;
+        }
+
+        .info-card p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .card-number {
+            font-size: 35px;
+            font-weight: bold;
+            color: #6F1609;
+            margin-bottom: 10px;
+        }
+
+        /* INFORMATION SECTIONS */
+        .information {
+            margin: 25px 5%;
+            padding: 45px;
+            background-color: white;
+            border-radius: 15px;
+            scroll-margin-top: 20px;
+        }
+
+        .information h2 {
+            font-size: 28px;
+            margin-bottom: 18px;
+            color: #6F1609;
+        }
+
+        .information p {
+            margin-bottom: 15px;
+        }
+
+        .information ul {
+            padding-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        .information li {
+            margin-bottom: 10px;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #6F1609;
+            font-weight: bold;
+        }
+
+        .back-button:hover {
+            text-decoration: underline;
+        }
+
+        /* HIGHLIGHT BOX */
+        .highlight {
+            padding: 25px;
+            margin-top: 20px;
+            background-color: #F8E7D6;
+            border-left: 5px solid #6F1609;
+            border-radius: 8px;
+        }
+
+        .highlight h3 {
+            margin-bottom: 10px;
+        }
+
+        /* TAKE ACTION */
+        .action {
+            margin: 30px 5%;
+            padding: 40px;
+            background-color: #F8E7D6;
+            color: #6F1609;
+            border-radius: 15px;
+            scroll-margin-top: 20px;
+        }
+
+        .action h2 {
+            margin-bottom: 15px;
+        }
+
+        .action li {
+            margin-bottom: 10px;
+        }
+
+        /* FOOTER */
+        footer {
+            margin-top: 40px;
+            padding: 30px;
+            text-align: center;
+            background-color: #eb442b;
+            color: white;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .card-container {
+                grid-template-columns: 1fr;
+            }
+
+            .information {
+                padding: 25px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+
+        <div class="logo">
+            <h1>C.O.R.E.</h1>
+            <p>Creating equal Opportunities for a Responsible and bright Environment.</p>
+        </div>
+
+        <nav>
+            <a href="sample mainpage.html">Home</a>
+            <a href="sdg5,1.html">Explore SDG 5</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <h1>SDG 5 - GENDER EQUALITY</h1>
+
+        <p>
+            Seeks to achieve gender equality and empower all women and men.
+        </p>
+
+        <a href="#topics" class="hero-button">
+            Discover More →
+        </a>
+
+    </section>
+
+
+    <!-- CLICKABLE INFORMATION CARDS -->
+    <section id="topics" class="card-section">
+
+        <h2>Explore Gender Equality</h2>
+
+        <p class="subtitle">
+            Select a topic below to learn more about SDG 5.
+        </p>
+
+        <div class="card-container">
+
+            <a href="#describe" class="info-card">
+                <div class="card-number">01</div>
+                <h3>Describe the problem</h3>
+                <p>Understand the problem SDG 5 is solving.</p>
+            </a>
+
+
+            <a href="#why" class="info-card">
+                <div class="card-number">02</div>
+                <h3>Why Do These Problems Occur?</h3>
+                <p>Learn why these problems occur.</p>
+            </a>
+
+
+            <a href="#actions" class="info-card">
+                <div class="card-number">03</div>
+                <h3>Actions, Solutions, and Ways of Helping Achieve SDG 5</h3>
+                <p>Discover actions, solutions, and ways that can help achieving SDG 5.</p>
+            </a>
+
+
+            <a href="#awareness" class="info-card">
+                <div class="card-number">04</div>
+                <h3>Spread Awareness</h3>
+                <p>Disseminate education materials regarding gender equality.</p>
+            </a>
+
+
+            <a href="#technology" class="info-card">
+                <div class="card-number">05</div>
+                <h3>Show How to use technology in a responsible manner</h3>
+                <p>Leverage technology to disseminate facts and foster solutions for issues related to gender equality.</p>
+            </a>
+
+
+            <a href="#statistics" class="info-card">
+                <div class="card-number">06</div>
+                <h3>Statistics</h3>
+                <p>Observe the growing numbers.</p>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECTION 1: DESCRIBE THE PROBLEM -->
+    <section id="describe" class="information">
+
+        <h2>01. Describe the problem</h2>
+
+         <ul>
+
+            <li>
+                <b>Gender Equality :</b>
+                A condition in which women and men have equal rights, responsibilities, opportunities, and treatment.
+            </li>
+
+            <li>
+                <b>Gender Discrimination :</b>
+                Unfair treatment of individuals based on gender.
+            </li>
+
+            <li>
+                <b>Women and Men Empowerment :</b>
+                The process of giving women and men equal rights, opportunities, freedom, and the ability to make their own decisions.
+            </li>
+
+        </ul>
+
+        <div class="highlight">
+            <h3>Main Problems</h3>
+
+          <ul>
+
+            <li>
+                <b>Gender discrimination and inequality.</b>
+            </li>
+
+            <li>
+                <b>Unequal opportunities in education and work.</b>
+            </li>
+
+            <li>
+                <b>Lack of women’s representation in leadership and decision-making.</b>
+            </li>
+
+        </ul>
+
+        </div>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 2: WHY DO THESE PROBLEMS OCCUR? -->
+    <section id="why" class="information">
+
+        <h2>02. Why do these problems occur?</h2>
+
+        <ul>
+
+            <li>
+                <b>Traditional beliefs and stereotypes create unfair expectations for both genders.</b>
+            </li>
+
+            <li>
+                <b>Unequal responsibilities limiting women’s opportunities.</b>
+            </li>
+
+            <li>
+                <b>Lack of representation of women in leadership affects equal decision-making.</b>
+            </li>
+
+        </ul>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 3: ACTIONS, SOLUTIONS AND WAYS -->
+    <section id="actions" class="information">
+
+        <h2>03. Actions, Solutions, and Ways</h2>
+
+        <ul>
+
+            <li>
+                <b>Treat everyone equally regardless of their gender.</b>
+            </li>
+
+            <li>
+                <b>Speak up against sexism, discrimination, and gender-based violence.</b>
+            </li>
+
+            <li>
+                <b>Support organizations and programs that protect and empower women and girls.</b>
+            </li>
+
+        </ul>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 4: SPREAD AWARENESS -->
+    <section id="awareness" class="information">
+
+        <h2>04. Spread awareness</h2>
+
+        <ul>
+
+            <li>Share information about the effects of gender discrimination, stereotypes, and abuse.</li>
+
+            <li>Encourage people to speak up against sexism, harassment, and unfair treatment.</li>
+
+            <li>Encourage everyone to support a safe, fair, and equal community.</li>
+
+        </ul>
+
+        <div class="highlight">
+
+            <h3>Why Spreading Awareness Matters</h3>
+
+            <p>
+               For people to be aware and knowledgable on what is happening to their surroundings, relating to the problem of SDG 5.
+            </p>
+
+        </div>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 5: HOW TO USE TECHNOLOGY IN A RESPONSIBLE MANNER? -->
+    <section id="technology" class="information">
+
+        <h2>05. How to use technology in a responsible manner?</h2>
+
+        <ul>
+
+            <li>Report online harassment, cyberbullying, and gender-based content.</li>
+
+            <li>Use social media to promote gender equality and women’s empowerment.</li>
+
+            <li>Avoid sharing sexist, discriminatory, or harmful content.</li>
+
+        </ul>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 6: STATISTICS -->
+    <section id="statistics" class="information">
+
+        <h2>06. Statistics</h2>
+
+        <ul>
+
+            <li>
+		<b>1 in 3 :</b>
+                Approximately one in three women worldwide experiences physical or sexual violence during their lifetime.
+            </li>
+
+            <li>
+		<b>122 million :</b>
+                Approximately 122 million girls worldwide were out of school in 2023.
+            </li>
+
+            <li>
+		<b>23.1% :</b>
+                Women held only 23.1% of parliamentary seats worldwide in 2024.
+            </li>
+
+            <li>
+		<b>2.5 hours :</b>
+                Women spend approximately 2.5 times more hours per day on unpaid domestic and care work than men.
+            </li>
+
+        </ul>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- IMPORTANCE -->
+    <section id="action" class="action">
+
+        <h2>Why is SDG 5 (Gender Equality)?</h2>
+
+        <p>
+            <b>Gender equality is important because it contributes to :</b>
+        </p>
+
+<br>
+
+        <ul>
+
+            <li>Equal rights, opportunities, and treatment for everyone.</li>
+
+            <li>Greater access to education and employment.</li>
+
+            <li>Economic growth and poverty reduction.</li>
+
+            <li>A safer, fairer, and more inclusive society.</li>
+
+        </ul>
+
+        <a href="sample mainpage.html" class="hero-button">
+            Back to Home →
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>C.O.R.E.</h2>
+
+        <p>Creating equal Opportunities for a Responsible and bright Environment</p>
+
+        <br>
+
+        <p>
+            <a href="sample mainpage.html">Home</a> |
+            <a href="sdg5,1.html">Explore SDG 5</a> |
+        </p>
+
+        <br>
+
+        <p>© 2026 C.O.R.E. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
