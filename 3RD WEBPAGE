@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDG 3 | Good Health and Well-being - C.O.R.E.</title>
+
+    <style>
+
+        /* GENERAL SETTINGS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #D4EDC9;
+            color: #183e2d;
+            line-height: 1.6;
+        }
+
+        /* NAVIGATION */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 5%;
+            background-color: #2c9c49;
+        }
+
+        .logo h1 {
+            font-size: 30px;
+        }
+
+        .logo p {
+            font-size: 12px;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #043E11;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #dca82f;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding: 60px 8%;
+            background-color: #e8edda;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .hero-button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 28px;
+            background-color: #2c9c49;
+            color: #183e2d;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        /* INFORMATION CARDS */
+        .card-section {
+            padding: 50px 5%;
+            text-align: center;
+        }
+
+        .card-section h2 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .card-section .subtitle {
+            margin-bottom: 30px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .info-card {
+            display: block;
+            background-color: white;
+            padding: 30px 20px;
+            border-radius: 15px;
+            border: 1px solid #d5dfce;
+            text-decoration: none;
+            color: #043E11;
+            transition: 0.3s;
+        }
+
+        .info-card:hover {
+            transform: translateY(-6px);
+            background-color: #fff4d7;
+            border-color: #187B14;
+        }
+
+        .info-card h3 {
+            margin-bottom: 12px;
+            font-size: 21px;
+        }
+
+        .info-card p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .card-number {
+            font-size: 35px;
+            font-weight: bold;
+            color: #043E11;
+            margin-bottom: 10px;
+        }
+
+        /* INFORMATION SECTIONS */
+        .information {
+            margin: 25px 5%;
+            padding: 45px;
+            background-color: white;
+            border-radius: 15px;
+            scroll-margin-top: 20px;
+        }
+
+        .information h2 {
+            font-size: 28px;
+            margin-bottom: 18px;
+            color: #043E11;
+        }
+
+        .information p {
+            margin-bottom: 15px;
+        }
+
+        .information ul {
+            padding-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        .information li {
+            margin-bottom: 10px;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #043E11;
+            font-weight: bold;
+        }
+
+        .back-button:hover {
+            text-decoration: underline;
+        }
+
+        /* HIGHLIGHT BOX */
+        .highlight {
+            padding: 25px;
+            margin-top: 20px;
+            background-color: #D6EEC9;
+            border-left: 5px solid #355C1E;
+            border-radius: 8px;
+        }
+
+        .highlight h3 {
+            margin-bottom: 10px;
+        }
+
+        /* TAKE ACTION */
+        .action {
+            margin: 30px 5%;
+            padding: 40px;
+            background-color: #174b35;
+            color: white;
+            border-radius: 15px;
+            scroll-margin-top: 20px;
+        }
+
+        .action h2 {
+            margin-bottom: 15px;
+        }
+
+        .action li {
+            margin-bottom: 10px;
+        }
+
+        /* FOOTER */
+        footer {
+            margin-top: 40px;
+            padding: 30px;
+            text-align: center;
+            background-color: #123c2b;
+            color: white;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .card-container {
+                grid-template-columns: 1fr;
+            }
+
+            .information {
+                padding: 25px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+
+        <div class="logo">
+            <h1>C.O.R.E.</h1>
+            <p><strong>C</strong>reating equal <strong>O</strong>pportunities for a <strong>R</strong>esponsible and bright <strong>E</strong>nvironment</p>
+        </div>
+
+        <nav>
+            <a href="sample mainpage.html">Home</a>
+            <a href="sdg3.html">Explore SDG 3</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <h1>SDG 3: Good Health and Well-being</h1>
+
+        <p>
+           Guarantee access to quality healthcare and foster physical and mental well-being for everyone.
+        </p>
+
+        <a href="#topics" class="hero-button">
+            Discover More →
+        </a>
+
+    </section>
+
+
+    <!-- CLICKABLE INFORMATION CARDS -->
+    <section id="topics" class="card-section">
+
+        <h2>Explore Good Health and Well-being</h2>
+
+        <p class="subtitle">
+            Select a topic below to learn more about SDG 3.
+        </p>
+
+        <div class="card-container">
+
+            <a href="#describe" class="info-card">
+                <div class="card-number">01</div>
+                <h3>Describe the Problem</h3>
+                <p>Understand the problem SDG 3 is solving.</p>
+            </a>
+
+
+            <a href="#why" class="info-card">
+                <div class="card-number">02</div>
+                <h3>Why Do These Problems Occur?</h3>
+                <p>Learn why these problems occur.</p>
+            </a>
+
+
+            <a href="#actions" class="info-card">
+                <div class="card-number">03</div>
+                <h3>Actions, Solutions, and Ways of Helping Achieve SDG 3</h3>
+                <p>Discover actions, solutions, and ways that can help achieving SDG 5.</p>
+            </a>
+
+
+            <a href="#awareness" class="info-card">
+                <div class="card-number">04</div>
+                <h3>Spread Awareness</h3>
+                <p>Disseminate education materials regarding gender equality.</p>
+            </a>
+
+
+            <a href="#technology" class="info-card">
+                <div class="card-number">05</div>
+                <h3>Show How to Use Technology in a Responsible Manner</h3>
+                <p>Leverage technology to disseminate facts and foster solutions for issues related to health and well-being.</p>
+            </a>
+
+
+            <a href="#statistics" class="info-card">
+                <div class="card-number">06</div>
+                <h3>Statistics</h3>
+                <p>Observe the growing numbers.</p>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECTION 1: Describe the Problem -->
+    <section id="describe" class="information">
+
+        <h2>01. Describe the Problem</h2>
+
+        <p>
+            Sustainable Development Goal 3 or Good Health and Well-Being ensures that the lives of the people
+ will continue to live healthily and promote well-being for all people at any age. This SDG focuses on 
+decreasing the numbers of preventable deaths, controlling diseases, and making safe and quality healthcare accessible to everyone.
+
+        </p>
+<p><strong>Widespread of Preventable Health problems:</strong>
+ Avoidable diseases like diabetes and dengue due to poor habits, unsafe vaccination, and weak sanitation.
+</p>
+
+        <p><strong>Unequal access to Healthcare:</strong> Poverty, high medical costs, and rural clinic shortages
+ prevent equal access to quality care.
+        </p>
+
+<p><strong>Challenges to overall Physical and Mental well-being:</strong> Financial struggles,
+ poor nutrition, and mental health harm on overall daily wellness
+</p>
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 2: Why Do These Problems Occur? -->
+    <section id="why" class="information">
+
+        <h2>02. Why Do these Problems Occur?</h2>
+
+        <p>
+            These types of problems happen when a person has limited access to medical care, 
+the high cost and lack of money/affordability of treatments and medicines, 
+and poor living conditions. (such as unsafe water, poor sanitation, and overcrowded housing.)
+        </p>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 3: Actions, Solutions, and Ways of Helping Achieve SDG 3-->
+    <section id="actions" class="information">
+
+        <h2>03. Actions, Solutions, and Ways of Helping Achieve SDG 3</h2>
+
+        <ul>
+
+            <li>
+                <b>Personal Habits:</b>
+                 Maintain proper hygiene (such as regular sanitation) to prevent infections and diseases.
+            </li>
+
+            <li>
+                <b>Nutrition:</b>
+               Eat balanced and nutritious foods regularly to strengthen the immune system and to avoid the risk of getting sick.
+            </li>
+
+            <li>
+                <b>Lifestyle:</b>
+                 Aim for a lifestyle that practices regular physical activity, complete rest, and avoiding harmful substances.
+            </li>
+
+        </ul>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 4: Spread Awareness -->
+    <section id="awareness" class="information">
+
+        <h2>04. Spread Awareness</h2>
+
+        <ul>
+
+            <li><strong>Education:</strong> In schools, students should be aware of how to take care of 
+their hygiene properly, prevent diseases, and healthy daily routines.</li>
+
+            <li><strong>Holistic Health:</strong>
+ Advocate for the equal importance of both physical and mental well-being, helping reduce stigma around mental health support.</li>
+
+	    <li><strong>Preventive Care:</strong>
+ Spread awareness in communities about available local health services, free vaccinations, and the value of routine medical checkups.</li>
+
+         
+
+        </ul>
+
+        <div class="highlight">
+
+            <h3>Why Spreading Awareness Matters?</h3>
+
+            <p>
+                For people to be more aware on things regarding their health and physical well-being.
+            </p>
+
+        </div>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 5: Show How to Use Technology in a Responsible Manner -->
+    <section id="technology" class="information">
+
+        <h2>05. Show How to Use Technology in a Responsible Manner</h2>
+
+
+        <ul>
+
+            <li><strong>Fact-Checking:</strong> Always check if the medical and health information you get online is from trusted websites or official health 
+organizations (like WHO or Department of Health), and verified medical professionals.</li>
+
+            <li><strong>Stopping Misinformation:</strong> Avoid sharing 
+unverified information, misleading health claims, or fake news on social media.</li>
+
+            <li><strong>Digital Learning:</strong> Use technology to access credible educational materials, fitness tools, and telehealth resources that support everyday wellness.</li>
+
+     
+          </ul>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 6: Statistics -->
+    <section id="statistics" class="information">
+
+        <h2>06. Statistics</h2>
+
+        <ul>
+
+            <li>
+		<b>1.3 Million</b>
+                people were newly infected with HIV worldwide in 2024.
+   </li>
+
+            <li>
+		<b>282 Million</b>
+                cases of malaria were estimated in 80 malaria endemic countries and areas in 2024.
+            </li>
+
+            <li>
+		<b>10.7 Million</b>
+                 fell ill with TB in 2024.
+            </li>
+
+            <li>
+		<b>1.410 Billion </b>
+               people were reported to require mass or individual treatment and care for neglected tropical diseases (NTDs) in 2024.
+            </li>
+
+        </ul>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- Important -->
+    <section id="action" class="action">
+
+        <h2>Why is SDG 3 (Good Health and Well-being) Important?</h2>
+
+        <p>
+            SDG 3 (Good Health and Well-being) is important because good health is essential 
+for people of all ages to survive, learn, and enjoy a fulfilling life. Access to proper healthcare, vaccines, 
+and disease prevention saves lives and keeps families from falling into poverty due to high medical bills or 
+missed work. By supporting both physical and mental well-being, SDG 3 helps children stay in school, 
+allows adults to work productively, and creates stronger, healthier communities for everyone.
+        </p>
+
+        <a href="sample mainpage.html" class="hero-button">
+            Back to Home →
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>C.O.R.E.</h2>
+
+        <p><strong>C</strong>reating equal <strong>O</strong>pportunities for a <strong>R</strong>esponsible and bright <strong>E</strong>nvironment</p>
+
+        <br>
+
+        <p>
+            <a href=" sample mainpage.html">Home</a> |
+            <a href="#topics">Explore SDG 3</a> |
+        </p>
+
+        <br>
+
+        <p>© 2026 C.O.R.E. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
