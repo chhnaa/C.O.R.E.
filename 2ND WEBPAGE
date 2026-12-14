@@ -1,0 +1,598 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDG 2 | Zero Hunger - C.O.R.E</title>
+
+    <style>
+
+        /* GENERAL SETTINGS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8edcf;
+            color: #5F5002;
+            line-height: 1.6;
+        }
+
+        /* NAVIGATION */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 5%;
+            background-color: #D19F2A;
+        }
+
+        .logo h1 {
+            font-size: 30px;
+        }
+
+        .logo p {
+            font-size: 12px;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #736002;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f8edcf;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding: 60px 8%;
+            background-color: #FEF8D2;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .hero-button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 28px;
+            background-color: #e5ae35;
+            color: #183e2d;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        /* INFORMATION CARDS */
+        .card-section {
+            padding: 50px 5%;
+            text-align: center;
+        }
+
+        .card-section h2 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .card-section .subtitle {
+            margin-bottom: 30px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .info-card {
+            display: block;
+            background-color: white;
+            padding: 30px 20px;
+            border-radius: 15px;
+            border: 1px solid #d5dfce;
+            text-decoration: none;
+            color: #183e2d;
+            transition: 0.3s;
+        }
+
+        .info-card:hover {
+            transform: translateY(-6px);
+            background-color: #fff4d7;
+            border-color: #e5ae35;
+        }
+
+        .info-card h3 {
+            margin-bottom: 12px;
+            font-size: 21px;
+        }
+
+        .info-card p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .card-number {
+            font-size: 35px;
+            font-weight: bold;
+            color: #dba62e;
+            margin-bottom: 10px;
+        }
+
+        /* INFORMATION SECTIONS */
+        .information {
+            margin: 25px 5%;
+            padding: 45px;
+            background-color: white;
+            border-radius: 15px;
+            scroll-margin-top: 20px;
+        }
+
+        .information h2 {
+            font-size: 28px;
+            margin-bottom: 18px;
+            color: #b48620;
+        }
+
+        .information p {
+            margin-bottom: 15px;
+        }
+
+        .information ul {
+            padding-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        .information li {
+            margin-bottom: 10px;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #b48620;
+            font-weight: bold;
+        }
+
+        .back-button:hover {
+            text-decoration: underline;
+        }
+
+        /* HIGHLIGHT BOX */
+        .highlight {
+            padding: 25px;
+            margin-top: 20px;
+            background-color: #f8edcf;
+            border-left: 5px solid #e5ae35;
+            border-radius: 8px;
+        }
+
+        .highlight h3 {
+            margin-bottom: 10px;
+        }
+
+        /* TAKE ACTION */
+        .action {
+            margin: 30px 5%;
+            padding: 40px;
+            background-color: #736002;
+            color: white;
+            border-radius: 15px;
+            scroll-margin-top: 20px;
+        }
+
+        .action h2 {
+            margin-bottom: 15px;
+        }
+
+        .action li {
+            margin-bottom: 10px;
+        }
+
+        /* FOOTER */
+        footer {
+            margin-top: 40px;
+            padding: 30px;
+            text-align: center;
+            background-color: #D19F2A;
+            color: 736002;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .card-container {
+                grid-template-columns: 1fr;
+            }
+
+            .information {
+                padding: 25px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+
+        <div class="logo">
+            <h1>C.O.R.E.</h1>
+               <p><strong>C</strong>reating equal <strong>O</strong>pportunities for a <strong>R</strong>esponsible and bright <strong>E</strong>nvironment</p>
+        </div>
+
+        <nav>
+            <a href="sample mainpage.html">Home</a>
+            <a href="#topics">Explore SDG 2</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <h1>SDG 2: ZERO HUNGER</h1>
+
+        <p>
+            Zero Hunger seeks to eradicate hunger and ensure everyone has access to nutritious food.
+        </p>
+
+        <a href="#topics" class="hero-button">
+            Discover More →
+        </a>
+
+    </section>
+
+
+    <!-- CLICKABLE INFORMATION CARDS -->
+    <section id="topics" class="card-section">
+
+        <h2>Explore Zero Hunger</h2>
+
+        <p class="subtitle">
+            Select a topic below to learn more about SDG 2.
+        </p>
+
+        <div class="card-container">
+
+            <a href="#describe" class="info-card">
+                <div class="card-number">01</div>
+                <h3>Describe the Problem</h3>
+                <p>Understand what problem SDG 2 is solving.</p>
+            </a>
+
+
+            <a href="#problem" class="info-card">
+                <div class="card-number">02</div>
+                <h3>Why Do These Problems Occur?</h3>
+                <p>Learn why these problems occur.</p>
+            </a>
+
+
+            <a href="#Actions" class="info-card">
+                <div class="card-number">03</div>
+                <h3>Actions, Solutions, and Ways of Helping Achieve SDG 2</h3>
+                <p>Discover the actions, solutions, and ways that can help achieving SDG 2.</p>
+            </a>
+
+
+            <a href="#awareness" class="info-card">
+                <div class="card-number">04</div>
+                <h3>Spread Awareness</h3>
+                <p>Disseminate education materials regarding hunger, poverty, food insecurity, and malnutrition.</p>
+            </a>
+
+
+            <a href="#Technology" class="info-card">
+                <div class="card-number">05</div>
+                <h3>Show How to Use Technology in a Responsible Manner</h3>
+                <p>Leverage technology to disseminate facts and foster solutions for issues related to hunger and malnutrition.</p>
+            </a>
+
+
+<a href="#statistics" class="info-card">
+                <div class="card-number">06</div>
+                <h3>Statistics</h3>
+                <p>Observe the growing numbers.</p>
+            </a>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- SECTION 1: Problem -->
+    <section id="describe" class="information">
+
+        <h2>01. Describe the Problem</h2>
+
+        <li>
+                <b>Hunger:</b> A state in which individuals lack enough food to sustain themselves.</li>
+
+ <li><b>Food Insecurity:</b> Lack of constant access to enough and nutritious food to lead an active and healthy life.</li>
+
+<li><b>Malnutrition:</b> A state brought about by inadequate, excess or imbalance of nutrients.</li>
+
+<li><b>Sustainable Agriculture:</b> Agricultural practices that enable the provision of food while preserving the natural resources for future generations.</li>
+
+
+        
+        <div class="highlight">
+            <h3>Main Problems:</h3>
+
+             <li>Hunger and food insecurity</li>
+<li>Malnutrition and undernutrition</li>
+<li>Poverty and poor access to nutritious food</li>
+<li>Uneven allocation of food resources</li>
+ <li>Unsustainable agricultural practices</li>
+
+        </div>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 2: Why do these Problems Occur? -->
+    <section id="problem" class="information">
+
+        <h2>02. Why do these Problems Occur?</h2>
+
+        <li>Poverty and unemployment make nutritious food scarce and hard to acquire.</li>
+<li>Natural calamities such as typhoons and drought affect crops and agricultural resources.</li>
+<li>Lack of farmland, pure water and farming equipment hinders food production.</li>
+<li>Food wastage and poor food distribution make food scarce.</li>
+<li>Climate change influences agricultural output and food supply.</li>
+
+      
+        <div class="highlight">
+
+            <h3>Did You Know?</h3>
+
+            <p>
+                Food scarcity persists because interconnected economic, environmental, and agricultural challenges make nutritious food difficult to produce and acquire. Poverty and unemployment leave many families unable to afford healthy food, while food production itself is hindered by a lack of farmland, pure water, and proper farming equipment. On top of these resource gaps, climate change and natural calamities such as typhoons and droughts severely damage crops, agricultural resources, and overall food output. Finally, widespread food wastage and poor distribution systems further reduce the food available to communities.
+            </p>
+
+        </div>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 3: Actions-->
+    <section id="Actions" class="information">
+
+        <h2>03. Actions, Solutions, and Ways of Helping Achieve SDG 2</h2>
+
+      
+
+        <ul>
+
+            <li>
+                <b>Organize</b>
+                community feeding programs for hungry individuals.
+            </li>
+
+            <li>
+                <b>Donate</b>
+   food and basic needs to those who require help.
+            </li>
+
+            <li>
+                <b>Help</b>
+ local farmers and buy food products from them.
+</li>
+            <li>
+                <b>Do not waste</b>
+                food and store the surplus properly.
+            </li>
+
+            <li>
+                <b>Encourage</b>
+                garden plots in one's yard and communal gardens.
+            </li>
+
+<li>
+<b>Promote</b>
+healthy and affordable foods.
+</li>
+
+<li>
+<b>Support</b> 
+sustainable agriculture that does not harm soils and waters.
+</li>
+
+        </ul>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 4: Awareness -->
+    <section id="awareness" class="information">
+
+        <h2>04. Spread Awareness</h2>
+
+       <p>Disseminate education materials regarding hunger, poverty, food insecurity, and malnutrition.</p>
+
+        <ul>
+
+            <li>Design posters and infographic materials that will spread knowledge about proper nutrition and healthy food choices.</li>
+
+            <li>Provide data and facts regarding hunger problems and its effects.</li>
+
+            <li>Encourage participation in food drives and feeding programs.</li>
+
+            <li>Inform people about the importance of helping local farmers.</li>
+
+            <li>Launch campaigns within schools on the theme of food security and food waste reduction.</li>
+
+        </ul>
+
+        <div class="highlight">
+
+            <h3>Why Spreading Awareness Matters</h3>
+
+            <p>
+               Raising awareness empowers communities with the knowledge to make healthier food choices, reduces food waste, and inspires collective action to support local farmers and end hunger.
+            </p>
+
+        </div>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 5: Technology-->
+    <section id="Technology" class="information">
+
+        <h2>05. Show how to Use Technology in a Responsible Manner</h2>
+
+<p>
+Leverage technology to disseminate facts and foster solutions for issues related to hunger and malnutrition.
+</p>
+
+        <ul>
+
+            <li>Use social media to promote feeding programs and other community activities related to food.</li>
+
+            <li>Share facts on the subjects of nutrition and food security.</li>
+
+            <li>Use websites to organize donation campaigns and other forms of community work.</li>
+
+            <li>Do not disseminate any misinformation related to food, nutrition, or agricultural practices.</li>
+
+            <li>Leverage websites to help local farmers and promote sustainable agriculture.</li>
+
+        </ul>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- SECTION 6: Statistics -->
+    <section id="statistics" class="information">
+
+        <h2>06. Statistics</h2>
+
+<h3>According to the United Nations...</h3>
+
+        <ul>
+
+            <li>
+         <b>8.2%:</b> This is the percentage of people who suffered from hunger in 2024 all over the world.
+
+            </li>
+
+            <li>
+               <b>2.3 billion:</b> This is the number of people who experienced food insecurity in 2024.
+
+            </li>
+
+            <li>
+                <b>23.2%:</b> Children below the age of five in the world were affected by stunted growth in 2024. 
+            </li>
+
+           
+
+        </ul>
+
+        <a href="#topics" class="back-button">↑ Back to Topics</a>
+
+    </section>
+
+
+    <!-- Why is it important? -->
+    <section id="important" class="action">
+
+        <h2>Why is SDG 2 (Zero Hunger) important?</h2>
+
+        <p>
+            SDG 2 (Zero Hunger) is important because access to nutritious food is essential for human survival, healthy growth, and everyday productivity. Proper nutrition prevents malnutrition, strengthens the immune system, and supports brain development so children can focus in school and adults can work effectively to support their families. Beyond feeding people, SDG 2 promotes sustainable agriculture that protects soil, water, and the environment while empowering local farmers with fair incomes and better resources. When communities have reliable access to healthy food, poverty decreases, local economies grow stronger, and society becomes more stable and resilient for everyone.
+        </p>
+
+      
+
+        <a href="sample mainpage.html" class="hero-button">
+            Back to Home →
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>C.O.R.E.</h2>
+
+    <p><strong>C</strong>reating equal <strong>O</strong>pportunities for a <strong>R</strong>esponsible and bright <strong>E</strong>nvironment</p>
+
+        <br>
+
+        <p>
+            <a href="sample mainpage.html">Home</a> |
+            <a href="sdg2fr.html">Explore SDG 2</a> |
+            
+        </p>
+
+        <br>
+
+        <p>© 2026 C.O.R.E. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
